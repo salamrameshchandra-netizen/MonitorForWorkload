@@ -1,0 +1,8 @@
+{
+  "name": "Cricket Workload Monitor",
+  "description": "Elite athlete science tracking dashboard monitoring bowling intensity, acute-to-chronic training load ratios (ACWR), match fatigue, and daily recovery indicators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
